@@ -36,7 +36,7 @@ const MODEL_MAPPING = {
   'nemotron-3-super-120b-a12b': 'nvidia/nemotron-3-super-120b-a12b',
   'kimi-k3.1-pro': 'moonshotai/kimi-k3.1-pro',
   'minimax-m3.1-flash': 'minimaxai/minimax-m3.1-flash',
-  'gpt-oss-20b': 'openai/gpt-oss-20b',
+  'glm-5-3-flash': 'z-ai/glm-5-3-flash',
   'gemma-4-31b-it': 'google/gemma-4-31b-it',
   'diffusiongemma-26b-a4b-it': 'google/diffusiongemma-26b-a4b-it'
 };
