@@ -34,7 +34,7 @@ const MODEL_MAPPING = {
   'nemotron-3.5-super-vl-120b-a12b': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'nemotron-3-nano-omni-30b-a3b-reasoning': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
   'nemotron-3-super-120b-a12b': 'nvidia/nemotron-3-super-120b-a12b',
-  'ising-calibration-1.5-31b': 'nvidia/ising-calibration-1.5-31b',
+  'kimi-k3.1-pro': 'moonshotai/kimi-k3.1-pro',
   'minimax-m3.1-flash': 'minimaxai/minimax-m3.1-flash',
   'gpt-oss-20b': 'openai/gpt-oss-20b',
   'gemma-4-31b-it': 'google/gemma-4-31b-it',
