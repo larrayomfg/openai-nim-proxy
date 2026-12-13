@@ -28,17 +28,12 @@ const ENABLE_THINKING_MODE = false; // Set to true to enable chat_template_kwarg
 
 // Model mapping
 const MODEL_MAPPING = {
-  'Mistral Large 4':  'mistralai/Mistral Large 4',
-  'mistral-large-4-1t-a52b': 'mistralai/mistral-large-4-1t-a52b',
-  'deepseek-v4.1-flash': 'deepseek-ai/deepseek-v4.1-flash',
   'nemotron-3.5-super-vl-120b-a12b': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'nemotron-3-nano-omni-30b-a3b-reasoning': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
   'nemotron-3-super-120b-a12b': 'nvidia/nemotron-3-super-120b-a12b',
   'kimi-k3.1-pro': 'moonshotai/kimi-k3.1-pro',
   'minimax-m3.1-flash': 'minimaxai/minimax-m3.1-flash',
   'glm-5-3-flash': 'z-ai/glm-5-3-flash',
-  'gemma-4-31b-it': 'google/gemma-4-31b-it',
-  'diffusiongemma-26b-a4b-it': 'google/diffusiongemma-26b-a4b-it'
 };
 
 // Health check endpoint
